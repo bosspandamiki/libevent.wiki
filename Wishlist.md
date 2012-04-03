@@ -9,8 +9,6 @@
 * EVFILT_USER support on kqueue platforms.
 * Drop-in support for other DNS resolver implementations.
 * A better Windows backend based on IOCP, WSAEventSelect, and RegisterWaitForSingleObject.  This is nontrivial, since the semantics of FD_WRITE in WSAEventSelect don't actually let you emulate EV_WRITE directly.  Code to look at here includes libunbound and Chris Davis's hybrid-loop stuff.  (Chris has a solution that just uses select for sockets.  libunbound requires the caller to explicitly say when they have gotten WSAEWOULDBLOCK on a socket.)
-* No identifiers starting with underscore.  They are reserved in C.  [I've got a plan for this](http://www.wangafu.net/~nickm/volatile/libevent-id-conversion.tar.gz),  but it needs review for correctness and sanity.
-* Eliminate the eventqueue data structure (see branch 21_eventlist_v3 in my public repository).
 * Better benchmarks, ideally based on sane loads.
 * More detailed benchmarks for particular weird corner-cases.
 * Fix the stupidness of our use of conditions to avoid event_del() races.
