@@ -12,6 +12,9 @@
 * Better benchmarks, ideally based on sane loads.
 * More detailed benchmarks for particular weird corner-cases.
 * Fix the stupidness of our use of conditions to avoid event_del() races.
+* A better solution than "deferred callbacks" to avoid callback circularity.
+* A solution to the openssl-bufferevent deadlock issue.
+* An NSPR-backed bufferevent implementation for people who prefer their TLS to be NSS-flavored.
 
 ## Stuff other people want (give a name or a handle if you add something here; please consider using the issue tracker instead.):
 
