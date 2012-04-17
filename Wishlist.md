@@ -15,6 +15,7 @@
 * A better solution than "deferred callbacks" to avoid callback circularity. (_Partially done in 21_event_callback_)
 * A solution to the openssl-bufferevent deadlock issue.
 * An NSPR-backed bufferevent implementation for people who prefer their TLS to be NSS-flavored.
+* ~~Monotonic time on more platforms.~~
 
 ## Stuff other people want (give a name or a handle if you add something here; please consider using the issue tracker instead.):
 
