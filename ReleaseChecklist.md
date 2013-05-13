@@ -11,7 +11,7 @@ I wrote up this document as a checklist of stuff to do before putting out a Libe
    * Windows XP
    * OSX 10.5
    * OpenSolaris
- * Run the various --disable-foo options.  They are: --disable-thread-support --disable-malloc-replacement --disable-openssl--disable-debug-mode.
+ * Run the various --disable-foo options.  They are: --disable-thread-support --disable-malloc-replacement --disable-openssl --disable-debug-mode.
  * Try building with -DUSE_DEBUG
  * Try building it on windows with -DUNICODE -D_UNICODE
  * Try building it with MSVC.
